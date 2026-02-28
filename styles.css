@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.header h1::before {
+    content: '🟦 ';
+}
+
+.subtitle {
+    color: #8b8b9e;
+    font-size: 1rem;
+}
+
+/* Input Section */
+.input-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.input-section input {
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 0.95rem;
+    font-family: 'Monaco', monospace;
+    margin-bottom: 15px;
+}
+
+.input-section input:focus {
+    outline: none;
+    border-color: #0052ff;
+}
+
+.input-section input::placeholder {
+    color: #666;
+}
+
+.main-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #0052ff 0%, #0040cc 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.main-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* QR Section */
+.qr-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.qr-section.hidden {
+    display: none;
+}
+
+.qr-box {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#qrCanvas {
+    display: block;
+}
+
+.address-display {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.address-display .label {
+    display: block;
+    color: #8b8b9e;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.address-display .address {
+    display: block;
+    font-family: 'Monaco', monospace;
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 15px;
+    word-break: break-all;
+}
+
+.copy-btn {
+    background: rgba(0, 212, 170, 0.2);
+    color: #00d4aa;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.copy-btn:hover {
+    background: rgba(0, 212, 170, 0.3);
+}
+
+/* Info Section */
+.info-section {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+}
+
+.info-section h3 {
+    color: #8b8b9e;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+
+.info-section h3:first-child {
+    margin-top: 0;
+}
+
+.info-section p {
+    color: #aaa;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Error */
+.error-box {
+    background: rgba(255, 80, 80, 0.1);
+    border: 1px solid rgba(255, 80, 80, 0.3);
+    border-radius: 15px;
+    padding: 15px;
+    color: #ff5050;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.error-box.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #666;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #0052ff;
+    text-decoration: none;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+}

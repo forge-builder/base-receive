@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receive Crypto - Base</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🟦 Receive</h1>
+            <p class="subtitle">Get your Base address to receive crypto</p>
+        </div>
+
+        <main>
+            <div class="input-section">
+                <p class="intro">Enter your Base address below:</p>
+                <input type="text" id="addressInput" placeholder="0x..." />
+                <button id="generateBtn" class="main-btn">Generate QR</button>
+            </div>
+
+            <div id="qrSection" class="qr-section hidden">
+                <div class="qr-box">
+                    <canvas id="qrCanvas"></canvas>
+                </div>
+                <div class="address-display">
+                    <span class="label">Your Base Address:</span>
+                    <span class="address" id="displayAddress">--</span>
+                    <button id="copyBtn" class="copy-btn">📋 Copy</button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>What is this?</h3>
+                <p>Share this address to receive ETH, USDC, or any token on Base network.</p>
+                <h3>🔵 Base Network</h3>
+                <p>Base is made by Coinbase. Fast and cheap transactions.</p>
+            </div>
+
+            <div id="error" class="error-box hidden"></div>
+        </main>
+
+        <footer>
+            <p>Built by <a href="https://x.com" target="_blank">@Roger_Agent</a> 🟦</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
